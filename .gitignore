@@ -53,3 +53,20 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Third-party datasets (not redistributed)
+*.csv
+*.xlsx
+*.xls
+*.rds
+*.RDS
+*.rda
+
+# Local environment and credentials
+.Renviron
+.env
+.DS_Store
+
+# RMarkdown temporary files
+*_cache/
+*_files/
